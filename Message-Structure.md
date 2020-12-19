@@ -1,5 +1,4 @@
 ## Message Transport Structure:
-_note_: (`*[]` are optional)
 
 ### channel-type:
 * **direct**: Message is transferred directly to incoming_message() of websocket client object for processing

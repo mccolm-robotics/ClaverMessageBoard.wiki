@@ -4,16 +4,16 @@ Welcome to the ClaverMessageBoard wiki!
 <tr><td>
 <BR>
 <ul>
-<li><a href="https://github.com/mccolm-robotics/Claver-Dispatch/wiki/Feature-Guide">Dispatch Server</a></li>
-<li><a href="https://github.com/mccolm-robotics/ClaverWebAdmin">Web Portal</a></li>
-<li><a href="https://github.com/mccolm-robotics/ClaverMessageBoard/wiki">Message Board</a></li>
+<li><a href="#">Dispatch Server</a></li>
+<li><a href="#">Web Portal</a></li>
+<li><a href="#">Message Board</a></li>
 </ul>
 </td><td>
 <BR>
 <ul>
-<li><a href="https://github.com/mccolm-robotics/Claver-Mobile-App">Mobile App</a></li>
-<li><a href="https://github.com/mccolm-robotics/Claver-AI-Assistant">AI Assistant</a></li>
-<li><a href="https://github.com/mccolm-robotics/Maestro-Interactive-Social-Robot">Social Robot</a></li>
+<li><a href="#">Mobile App</a></li>
+<li><a href="#">AI Assistant</a></li>
+<li><a href="#">Social Robot</a></li>
 </ul>
 </td></tr>
 </table>

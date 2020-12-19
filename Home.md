@@ -37,9 +37,9 @@ Welcome to the ClaverMessageBoard wiki!
 <td align="center"><img src="https://github.com/mccolm-robotics/Claver-Mobile-App/blob/master/docs/img/storage-icon.png"></td>
 </tr>
 <tr>
-<td><a href="wiki/Feature-Guide">Feature Guide</a></td>
-<td><a href="wiki/Settings">Configuration Options</a></td>
-<td><a href="wiki/Development">Hacking the server</a></td>
+<td><a href="#">Feature Guide</a></td>
+<td><a href="#">Configuration Options</a></td>
+<td><a href="#">Hacking the server</a></td>
 <td><a href="wiki/Technical-Documentation">Technical Documentation</a></td>
 </tr>
 <tr>

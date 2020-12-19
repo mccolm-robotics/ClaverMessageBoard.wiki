@@ -1,15 +1,5 @@
 ## Message Transport Structure:
 
-### channel-type:
-* **direct**: Message is transferred directly to incoming_message() of websocket client object for processing
-* **deliver**: Sends message through message queue to inbox of client object 
-
-### endpoint (channel-type = 'deliver'):
-* **coupler**: Message is processed by client object
-* **client**: Message is passed directly to client endpoint without processing
-
-***
-
 ## Message Components
 > `dictionary = {<type>, <property>, <values = {<attribute = parameters>}> }`
 

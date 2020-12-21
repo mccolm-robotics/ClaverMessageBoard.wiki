@@ -28,10 +28,10 @@ This module formats and displays messages on the notification panel
 
 ### -> Notification Manager -> `mode_action`
 A dictionary specifying the action to trigger when the notification is clicked.
-> `{'target': 'settings', 'action': 'display_menu', 'value': {'menu': 'network'}}`
-* **type**: The 'mode' module to process message
-<BR>⚬ 'system'
-* **property**: The 'property' managed by the mode processor
-<BR>⚬ 'network'
-* **values**: The event triggers for listeners in the mode processor
-<BR>⚬ {&lt;error&gt;: "bad_server_ip"}
+> `{<target>:str, <action>:str, <view>:dict}`
+* **target**: The 'mode' module to process message (identical values to 'type')
+<BR>⚬ 'settings'
+* **action**: The 'action' managed by the mode processor (similar purpose as 'property')
+<BR>⚬ 'display_menu'
+* **view**: The gui to display that corresponds with this notification action
+<BR>⚬ {&lt;menu&gt;: "network"}

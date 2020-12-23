@@ -8,7 +8,7 @@ _example_: `msg = {"type": "state", "property": "users", "values": {"count": 1}}
 This module accepts incoming JSON messages and routes them to the module identified by 'type'.
 > `{<type>:str, <property>:str, <values>:dict}`
 
-* **type**: The 'mode' module to process message
+* **type**: The 'mode' module that will process the message
 <BR>⚬ 'system'
 * **property**: The 'property' managed by the mode processor
 <BR>⚬ 'network'

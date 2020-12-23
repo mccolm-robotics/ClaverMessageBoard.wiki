@@ -5,7 +5,7 @@ _example_: `msg = {"type": "state", "property": "users", "values": {"count": 1}}
 
 ## Client Messages (Internal)
 ### -> Router
-This module is accepts incoming JSON messages and routes them to the appropriate module.
+This module accepts incoming JSON messages and routes them to the appropriate module.
 > `{<type>:str, <property>:str, <values>:dict}`
 
 * **type**: The 'mode' module to process message

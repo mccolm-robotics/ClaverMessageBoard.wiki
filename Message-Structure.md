@@ -24,7 +24,6 @@ This module formats and displays messages on the notification panel
 * **text**: The string value to be displayed in the notification panel
 * **priority**: Allows alerts to be displayed as blocking gui elements
 <BR>⚬ (3) display in order of receipt; (2) display at top of list; (1) display as blocking alert
-* **alert_type**: The string value of an alert display type
 
 ### -> Notification Manager -> `mode_action`
 A dictionary specifying the action to trigger when the notification is clicked.
